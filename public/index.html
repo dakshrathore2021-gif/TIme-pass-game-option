@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Choice Winning Game</title>
+<link rel="stylesheet" href="box.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<header>
+<h1>Lucky Man??</h1>
+<p>Choose wisely. Winner will get 5X!</p>
+</header>
+
+<div class="game-card">
+
+<div class="top-bar">
+<div class="round">Round #1</div>
+<div class="players">Players: 5</div>
+</div>
+
+<div class="timer-container">
+<div id="timer-bar"></div>
+</div>
+
+<div class="time-text">
+Time Left: <span id="time">30</span>s
+</div>
+
+<div class="options">
+
+<div class="option-card" onclick="selectOption('A')">
+<span>Option A</span>
+</div>
+
+<div class="option-card" onclick="selectOption('B')">
+<span>Option B</span>
+</div>
+
+<div class="option-card" onclick="selectOption('C')">
+<span>Option C</span>
+</div>
+
+</div>
+
+</div>
+
+<div id="result-popup" class="popup">
+<div class="popup-content">
+<h2>Round Result</h2>
+<p id="winner"></p>
+<button onclick="startNewRound()">Next Round</button>
+</div>
+</div>
+
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
